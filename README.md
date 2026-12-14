@@ -14,6 +14,13 @@
 
 </div>
 
+> [!IMPORTANT]
+> **This repository is archived.** Development continues at
+> **[Copera-ai/termio](https://github.com/Copera-ai/termio)** as Copera SSH (aka Termio):
+> sign-in with Copera SSO and vaults shared with people and teams of your Copera workspace.
+> The macOS app stays open source there. This repository and its self-hosted server are no
+> longer maintained, and v0.1.0 below is its final release.
+
 Hosts, groups, keys and known hosts live in vaults: a personal vault for you, shared vaults for
 your team. Vaults sync between your Macs through a small API you can run yourself, and the
 server only ever stores sealed blobs: it never sees a host name, a username, a password or a key.
